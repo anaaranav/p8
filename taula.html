@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>taula</title>
+  </head>
+  <style>
+    .container {
+      width: 100vw;
+      height: 100vh;
+      display: grid;
+      grid-template-areas:
+        'mantell mantell mantell'
+        'pata_1 - pata_2';
+      grid-template-columns: 1fr 2fr 1fr;
+    }
+
+    .mantell {
+      grid-area: mantell;
+      background: red;
+    }
+
+    .container_2 {
+      width: 100%;
+      height: 100%;
+      display: grid;
+      grid-template-areas:
+        '. servilleta_1 . . .'
+        'plat_1 got_1 . . servilleta_2'
+        '. . . . plat_2'
+        '. . . got_2 .';
+      grid-template-columns: repeat(5, 1fr);
+      grid-template-rows: repeat(4, 1fr);
+    }
+
+    .servilleta_1 {
+      grid-area: servilleta_1;
+      background: pink;
+    }
+
+    .got_1 {
+      grid-area: got_1;
+      border: 15px blue solid;
+      background: rgb(0, 0, 100);
+    }
+
+    .plat_1 {
+      grid-area: plat_1;
+      border-radius: 100%;
+      background: grey;
+    }
+
+    .servilleta_2 {
+      grid-area: servilleta_2;
+      background: purple;
+    }
+
+    .got_2 {
+      grid-area: got_2;
+      border: 5px blue solid;
+      background: rgb(0, 0, 100);
+    }
+
+    .plat_2 {
+      grid-area: plat_2;
+      border-radius: 100%;
+      background: white;
+    }
+
+    .pata_1 {
+      grid-area: pata_1;
+      background: blue;
+    }
+
+    .pata_2 {
+      grid-area: pata_2;
+      background: green;
+    }
+  </style>
+  <body>
+    <div class="container">
+      <div class="mantell">
+        <div class="container_2">
+          <div class="servilleta_1"></div>
+          <div class="servilleta_2"></div>
+          <div class="plat_1"></div>
+          <div class="plat_2"></div>
+          <div class="got_1"></div>
+          <div class="got_2"></div>
+        </div>
+      </div>
+      <div class="pata_1"></div>
+      <div class="pata_2"></div>
+    </div>
+  </body>
+</html>
